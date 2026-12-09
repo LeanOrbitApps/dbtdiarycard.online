@@ -21,7 +21,9 @@ Marketing site for **DBT Diary Card: Skills Tracker** (Lean Orbit LLC), served b
 2. Add the URL to `sitemap.xml`.
 3. Link to it from at least one existing page. Pages nothing links to are slow to get indexed.
 
-Keep App Store links pointing to `https://apps.apple.com/app/id6759234731`.
+App Store links (`href`s) use the App Store Connect campaign link, so installs from this site show up under Analytics → Acquisition → Campaigns as `dbtdiarycard-online`:
+`https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&ct=dbtdiarycard-online&mt=8` (write `&amp;` for `&` inside HTML attributes).
+Leave the plain `https://apps.apple.com/app/id6759234731` in JSON-LD (`installUrl`, `downloadUrl`, `sameAs`) and in `llms.txt`. Those identify the app, and a tagged link copied by an AI assistant would misattribute its traffic to this campaign.
 
 ## Visitors' data
 
