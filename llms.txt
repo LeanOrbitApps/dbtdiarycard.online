@@ -9,6 +9,7 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [Free online DBT diary card](https://dbtdiarycard.online/): Fill in a weekly DBT diary card in the browser. Tracks urges, emotions and target behaviors (0–5), a 0–7 skills-use rating, daily notes, and a checklist of 30 DBT skills across all four modules. Customizable rows, saved on the device, print or save a PDF, CSV export.
 - [Printable DBT diary card](https://dbtdiarycard.online/printable-dbt-diary-card/): A blank one-page DBT diary card PDF in US Letter and A4.
 - [Printable DBT skills cards](https://dbtdiarycard.online/blog/dbt-skills-cards/): 30 pocket-size DBT skills cards (mindfulness, interpersonal effectiveness, emotion regulation, distress tolerance) plus 2 blank cards, as a free PDF.
+- [Daily DBT diary card](https://dbtdiarycard.online/blog/daily-dbt-diary-card/#download): A free one-page daily DBT diary card PDF (urges and emotions 0–5, target behaviors, 30 skills, 0–7 skills use, notes) in US Letter and A4.
 - [DEAR MAN worksheet](https://dbtdiarycard.online/blog/dear-man-dbt/#worksheet): A free one-page DEAR MAN worksheet PDF for planning a conversation.
 
 ## Guides
@@ -16,6 +17,7 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [DBT diary card example](https://dbtdiarycard.online/blog/dbt-diary-card-example/): A filled-in week of a DBT diary card, explained row by row.
 - [Wise mind in DBT](https://dbtdiarycard.online/blog/wise-mind-dbt/): Emotion mind, reasonable mind and wise mind, with five practices.
 - [DEAR MAN DBT skill](https://dbtdiarycard.online/blog/dear-man-dbt/): The seven DEAR MAN steps, an example script, and DEAR MAN vs. GIVE vs. FAST.
+- [Daily vs weekly DBT diary card](https://dbtdiarycard.online/blog/daily-dbt-diary-card/): The standard DBT diary card is weekly but filled in daily; when a one-page daily card helps and how the two fit together.
 - [DBT skills cards](https://dbtdiarycard.online/blog/dbt-skills-cards/): All 30 skills with a one-line description and cues for each.
 - [All guides](https://dbtdiarycard.online/blog/)
 
