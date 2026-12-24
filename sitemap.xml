@@ -28,4 +28,7 @@
     <image:image><image:loc>https://dbtdiarycard.online/blog/dbt-cheat-sheet/which-dbt-skill.png</image:loc></image:image>
     <image:image><image:loc>https://dbtdiarycard.online/blog/dbt-cheat-sheet/dbt-acronyms.png</image:loc></image:image>
   </url>
+  <url><loc>https://dbtdiarycard.online/blog/dbt-diary-card-apps/</loc><lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://dbtdiarycard.online/blog/dbt-diary-card-apps/dbt-diary-card-apps-og.png</image:loc></image:image>
+  </url>
 </urlset>
