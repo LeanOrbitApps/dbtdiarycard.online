@@ -29,6 +29,8 @@ App Store links (`href`s) use the App Store Connect campaign link, so installs f
 `https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&ct=dbtdiarycard-online&mt=8` (write `&amp;` for `&` inside HTML attributes).
 Leave the plain `https://apps.apple.com/app/id6759234731` in JSON-LD (`installUrl`, `downloadUrl`, `sameAs`) and in `llms.txt`. Those identify the app, and a tagged link copied by an AI assistant would misattribute its traffic to this campaign.
 
+`iphone/index.html` is the short link https://dbtdiarycard.online/iphone for TikTok captions and the bio. It redirects to the same App Store link with `ct=tiktok`, and shows a badge if the redirect is blocked. The destination appears three times in that file (script, noscript refresh, badge); change all three together. It is noindex, so keep it out of `sitemap.xml`.
+
 ## Visitors' data
 
 The diary card stores entries in the browser's localStorage under the key `lo-dbt-diary-card-v1`. That storage belongs to this domain. If the domain ever changes, visitors would lose their saved entries, so don't change it lightly.
