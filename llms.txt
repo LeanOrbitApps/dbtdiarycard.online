@@ -14,10 +14,12 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [DBT cheat sheet](https://dbtdiarycard.online/blog/dbt-cheat-sheet/#download): A free three-page PDF with icons: all 30 DBT skills on one page, which skill to use for nine common feelings, and eight DBT acronyms spelled out. US Letter and A4.
 - [Wise mind worksheet](https://dbtdiarycard.online/blog/wise-mind-dbt/#download): A free two-page wise mind PDF: a handout with a diagram and seven practices, and a worksheet for one situation plus a week of practice. US Letter and A4.
 - [DEAR MAN worksheet](https://dbtdiarycard.online/blog/dear-man-dbt/#worksheet): A free one-page DEAR MAN worksheet PDF for planning a conversation.
-- [All DBT tools](https://dbtdiarycard.online/tools/): One page linking to the skill finder, breathing timer and online diary card.
+- [All DBT tools](https://dbtdiarycard.online/tools/): One page linking to the skill finder, breathing timer, check the facts and online diary card.
 - [Which DBT skill should I use?](https://dbtdiarycard.online/tools/which-dbt-skill/): A two-tap skill finder. Pick a feeling and its strength from 0 to 5, and get one or two DBT skills. Answers are not saved or sent.
 - [Paced breathing timer](https://dbtdiarycard.online/tools/paced-breathing/): A timer for the DBT TIPP skill, in for 5 and out for 7 (or 4 and 6), for 1, 2 or 5 minutes.
 - [Chain analysis worksheet](https://dbtdiarycard.online/blog/dbt-chain-analysis/#worksheet): A free two-page DBT chain analysis PDF: what happened link by link, then a plan for skills, prevention and repair. US Letter and A4.
+- [Check the facts tool and worksheet](https://dbtdiarycard.online/blog/check-the-facts-dbt/#tool): Six questions to check whether a feeling fits what happened, with a suggested next skill. Answers are not saved or sent. Also a free two-page PDF, US Letter and A4.
+- [Opposite action chart and worksheet](https://dbtdiarycard.online/blog/opposite-action-dbt/#worksheet): A free two-page PDF: nine emotions with their urges and opposite actions, and a worksheet for one feeling. US Letter and A4.
 - [DBT printables for therapists](https://dbtdiarycard.online/for-therapists/): Every diary card, skills card and worksheet PDF in one table, US Letter and A4. Therapists may print, photocopy and share them with clients and groups for free, unmodified; not for resale or reposting.
 
 ## Guides
@@ -31,6 +33,8 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [DBT skills cheat sheet](https://dbtdiarycard.online/blog/dbt-cheat-sheet/): 30 DBT skills in a few words each, a table matching feelings (angry, anxious, flooded, ashamed, awake at night) to skills, and STOP, TIPP, ACCEPTS, IMPROVE, PLEASE, DEAR MAN, GIVE and FAST spelled out.
 - [Top 10 DBT diary card apps](https://dbtdiarycard.online/blog/dbt-diary-card-apps/): The first ten US App Store results for "dbt diary card" on December 24, 2026, compared by price, PDF export, app lock, reminders and privacy label. Written by the developer of one of the apps.
 - [DBT chain analysis](https://dbtdiarycard.online/blog/dbt-chain-analysis/): The parts of a behavior chain, eight steps, a filled-in example, which skills fit which link, and missing links analysis.
+- [Opposite action](https://dbtdiarycard.online/blog/opposite-action-dbt/): The DBT skill for when a feeling doesn't fit the facts. A chart for nine emotions, seven steps, examples for anger and everyday situations, and when not to use it.
+- [Check the facts](https://dbtdiarycard.online/blog/check-the-facts-dbt/): The DBT skill for separating what happened from the story about it. Six steps, examples, and what to do when a feeling fits or doesn't.
 - [All guides](https://dbtdiarycard.online/blog/)
 
 ## The iPhone and iPad app
