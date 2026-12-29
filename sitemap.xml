@@ -40,6 +40,14 @@
     <image:image><image:loc>https://dbtdiarycard.online/blog/dbt-chain-analysis/chain-analysis-example.png</image:loc></image:image>
     <image:image><image:loc>https://dbtdiarycard.online/blog/dbt-chain-analysis/chain-analysis-worksheet.png</image:loc></image:image>
   </url>
+  <url><loc>https://dbtdiarycard.online/blog/opposite-action-dbt/</loc><lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://dbtdiarycard.online/blog/opposite-action-dbt/opposite-action-chart.png</image:loc></image:image>
+    <image:image><image:loc>https://dbtdiarycard.online/blog/opposite-action-dbt/opposite-action-worksheet.png</image:loc></image:image>
+  </url>
+  <url><loc>https://dbtdiarycard.online/blog/check-the-facts-dbt/</loc><lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://dbtdiarycard.online/blog/check-the-facts-dbt/check-the-facts-worksheet.png</image:loc></image:image>
+    <image:image><image:loc>https://dbtdiarycard.online/blog/check-the-facts-dbt/check-the-facts-guide.png</image:loc></image:image>
+  </url>
   <url><loc>https://dbtdiarycard.online/tools/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://dbtdiarycard.online/tools/which-dbt-skill/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://dbtdiarycard.online/tools/paced-breathing/</loc><lastmod>2026-12-29</lastmod></url>
