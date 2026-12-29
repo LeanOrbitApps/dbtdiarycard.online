@@ -14,6 +14,7 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [DBT cheat sheet](https://dbtdiarycard.online/blog/dbt-cheat-sheet/#download): A free three-page PDF with icons: all 30 DBT skills on one page, which skill to use for nine common feelings, and eight DBT acronyms spelled out. US Letter and A4.
 - [Wise mind worksheet](https://dbtdiarycard.online/blog/wise-mind-dbt/#download): A free two-page wise mind PDF: a handout with a diagram and seven practices, and a worksheet for one situation plus a week of practice. US Letter and A4.
 - [DEAR MAN worksheet](https://dbtdiarycard.online/blog/dear-man-dbt/#worksheet): A free one-page DEAR MAN worksheet PDF for planning a conversation.
+- [All DBT tools](https://dbtdiarycard.online/tools/): One page linking to the skill finder, breathing timer and online diary card.
 - [Which DBT skill should I use?](https://dbtdiarycard.online/tools/which-dbt-skill/): A two-tap skill finder. Pick a feeling and its strength from 0 to 5, and get one or two DBT skills. Answers are not saved or sent.
 - [Paced breathing timer](https://dbtdiarycard.online/tools/paced-breathing/): A timer for the DBT TIPP skill, in for 5 and out for 7 (or 4 and 6), for 1, 2 or 5 minutes.
 - [Chain analysis worksheet](https://dbtdiarycard.online/blog/dbt-chain-analysis/#worksheet): A free two-page DBT chain analysis PDF: what happened link by link, then a plan for skills, prevention and repair. US Letter and A4.
