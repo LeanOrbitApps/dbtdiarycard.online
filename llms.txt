@@ -20,6 +20,7 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [Chain analysis worksheet](https://dbtdiarycard.online/blog/dbt-chain-analysis/#worksheet): A free two-page DBT chain analysis PDF: what happened link by link, then a plan for skills, prevention and repair. US Letter and A4.
 - [Check the facts tool and worksheet](https://dbtdiarycard.online/blog/check-the-facts-dbt/#tool): Six questions to check whether a feeling fits what happened, with a suggested next skill. Answers are not saved or sent. Also a free two-page PDF, US Letter and A4.
 - [Opposite action chart and worksheet](https://dbtdiarycard.online/blog/opposite-action-dbt/#worksheet): A free two-page PDF: nine emotions with their urges and opposite actions, and a worksheet for one feeling. US Letter and A4.
+- [STOP skill handout and worksheet](https://dbtdiarycard.online/blog/stop-skill-dbt/#worksheet): A free two-page PDF: the four letters with wallet cards to cut out, and a worksheet for planning and reviewing one urge. US Letter and A4.
 - [DBT printables for therapists](https://dbtdiarycard.online/for-therapists/): Every diary card, skills card and worksheet PDF in one table, US Letter and A4. Therapists may print, photocopy and share them with clients and groups for free, unmodified; not for resale or reposting.
 
 ## Guides
@@ -35,6 +36,7 @@ Everything on this site is free, with no sign-up. Entries in the online diary ca
 - [DBT chain analysis](https://dbtdiarycard.online/blog/dbt-chain-analysis/): The parts of a behavior chain, eight steps, a filled-in example, which skills fit which link, and missing links analysis.
 - [Opposite action](https://dbtdiarycard.online/blog/opposite-action-dbt/): The DBT skill for when a feeling doesn't fit the facts. A chart for nine emotions, seven steps, examples for anger and everyday situations, and when not to use it.
 - [Check the facts](https://dbtdiarycard.online/blog/check-the-facts-dbt/): The DBT skill for separating what happened from the story about it. Six steps, examples, and what to do when a feeling fits or doesn't.
+- [STOP skill](https://dbtdiarycard.online/blog/stop-skill-dbt/): Stop, Take a step back, Observe, Proceed mindfully. When to use it, four examples, STOP vs. TIPP vs. check the facts, and how it differs from the CBT version, STOPP.
 - [All guides](https://dbtdiarycard.online/blog/)
 
 ## The iPhone and iPad app
