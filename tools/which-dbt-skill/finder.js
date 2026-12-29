@@ -15,7 +15,7 @@ var K={
  cope:['Cope ahead','er-5','Picture the hard moment and rehearse how you’ll handle it.'],
  mastery:['Build mastery','er-4','Do one small thing that’s slightly hard, like washing three dishes.'],
  nonj:['Nonjudgmental stance','mf-4','Say what happened without the insults. “I forgot,” not “I’m useless.”'],
- dear:['DEAR MAN','ie-0','Say the facts, how you feel, and exactly what you’re asking for.','/blog/dear-man-dbt/','See the steps and a script'],
+ dear:['DEAR MAN','ie-0','Say the facts, how you feel, and exactly what you’re asking for.','/blog/dear-man-dbt/#builder','Build your script'],
  fast:['FAST','ie-2','Be fair, don’t over-apologize, stick to your values, and be truthful.'],
  radical:['Radical acceptance','dt-6','Say, “This is what happened.” Accepting it isn’t approving of it.'],
  willing:['Willingness','dt-8','Ask, “What does this moment need from me?” Then do that one thing.'],
