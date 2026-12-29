@@ -266,6 +266,7 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 <section class="section dc-content" id="dbt-skills"><div class="wrap narrow prose">
 <p class="eyebrow">Skills checklist</p>
 <h2>The DBT skills on this card</h2>
+<p>Not sure which one to use? <a href="/tools/which-dbt-skill/">Find a skill in two taps</a>, or start the <a href="/tools/paced-breathing/">paced breathing timer</a>.</p>
 <p>The skills section lists 30 core skills from Marsha Linehan's four DBT skills modules. Check a skill on any day you practiced it, even briefly. You can hide the checklist under <em>Customize rows</em> if your program tracks skills differently. Want them in your pocket? Print the same 30 as <a href="/blog/dbt-skills-cards/">free DBT skills cards</a>, or see them all on a one-page <a href="/blog/dbt-cheat-sheet/">DBT cheat sheet</a>.</p>
 <div class="module-list">
 <div><h3>Mindfulness</h3><p><a href="/blog/wise-mind-dbt/">Wise mind</a>, observe, describe, participate, nonjudgmental stance, one-mindfully, effectiveness.</p></div>
@@ -356,7 +357,8 @@ var SECS=[{key:'urges',title:'Urges',hint:'0 = none · 5 = most intense',kind:'r
 
 var S=null, storeOK=true, crisisHidden=false, iosPrompt=false;
 try{var raw=localStorage.getItem(KEY); if(raw) S=JSON.parse(raw);}catch(e){storeOK=false;}
-if(!S||typeof S!=='object'||!S.cfg) S={v:1,cfg:defaults(),days:{},weeks:{}};
+if(!S||typeof S!=='object') S={v:1,days:{},weeks:{}};
+if(!S.cfg) S.cfg=defaults(); // the tools can save a skill before the card has ever been opened
 S.days=S.days||{}; S.weeks=S.weeks||{};
 var C=S.cfg;
 
@@ -398,9 +400,15 @@ function wmeta(){var w=S.weeks[keys[0]]; return w||{};}
 
 // ---- persistence
 var saveT=null, statusEl=$('dc-status');
-function persist(){try{localStorage.setItem(KEY,JSON.stringify(S)); storeOK=true; var t=new Date(); statusEl.textContent='Saved on this device · '+t.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}); statusEl.classList.remove('bad');}catch(e){storeOK=false; statusEl.textContent='Your browser is blocking storage, so entries won’t be kept. Print or download a CSV before closing.'; statusEl.classList.add('bad');}}
+function persist(){saveT=null; try{localStorage.setItem(KEY,JSON.stringify(S)); storeOK=true; var t=new Date(); statusEl.textContent='Saved on this device · '+t.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}); statusEl.classList.remove('bad');}catch(e){storeOK=false; statusEl.textContent='Your browser is blocking storage, so entries won’t be kept. Print or download a CSV before closing.'; statusEl.classList.add('bad');}}
 function changed(){clearTimeout(saveT); saveT=setTimeout(persist,250); refreshDerived();}
 if(!storeOK){statusEl.textContent='Your browser is blocking storage, so entries won’t be kept. Print or download a CSV before closing.'; statusEl.classList.add('bad');}
+
+// The tools under /tools/ tick skills in the same storage. Save before leaving, and re-read on return, so neither overwrites the other.
+function reload(){if(saveT) return; try{var o=JSON.parse(localStorage.getItem(KEY)); if(!o||typeof o!=='object') return; S=o; S.cfg=S.cfg||defaults(); S.days=S.days||{}; S.weeks=S.weeks||{}; C=S.cfg; render(); renderCust();}catch(e){}}
+window.addEventListener('pagehide',function(){if(saveT){clearTimeout(saveT); persist();}});
+window.addEventListener('pageshow',function(e){if(e.persisted) reload();});
+window.addEventListener('storage',function(e){if(e.key===KEY&&(document.hidden||!root.contains(document.activeElement))) reload();});
 
 // ---- colors
 function shade(v,max){var t=Math.max(0,Math.min(1,v/max)); var a=[255,255,255], b=[25,92,78]; var t2=0.12+t*0.88; if(v===0) t2=0.06; var c=a.map(function(x,i){return Math.round(x+(b[i]-x)*t2);}); return {bg:'rgb('+c.join(',')+')', fg:t2>0.55?'#fff':'#183a33'};}
