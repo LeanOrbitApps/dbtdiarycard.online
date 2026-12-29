@@ -8,7 +8,7 @@ var A=[['no','No, it doesn’t fit'],['part','It fits, but it’s too strong'],[
 var T={
  no:['Try opposite action','The feeling is real, but it’s pointing the wrong way this time. Notice what it’s pushing you to do, then do the reverse, all the way.','/blog/opposite-action-dbt/','See the opposite action'],
  part:['Turn it down, then deal with what’s real','Slow your breathing for two minutes. Then pick the one part that is true, and decide what to do about that part only.','/tools/paced-breathing/','Start the breathing timer'],
- yes:['Work on the problem','Your feeling makes sense. Name the problem in one sentence and pick one thing you can do about it. If you can’t change it, practice accepting that it happened, which isn’t the same as approving.','/blog/dear-man-dbt/','Need to ask for something? DEAR MAN'],
+ yes:['Work on the problem','Your feeling makes sense. Name the problem in one sentence and pick one thing you can do about it. If you can’t change it, practice accepting that it happened, which isn’t the same as approving.','/blog/dear-man-dbt/#builder','Need to ask for something? DEAR MAN'],
  unsure:['Find out one thing first','Which single fact would settle it? Ask, or wait for it. Until then, hold off on anything you can’t take back.','/blog/wise-mind-dbt/','Ask wise mind']
 };
 var root=document.getElementById('facts'),$=function(id){return document.getElementById(id);},emo=null,lvl=null,ans=null,h='';
