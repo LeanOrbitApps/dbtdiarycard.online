@@ -12,6 +12,8 @@ Marketing site for **DBT Diary Card: Skills Tracker** (Lean Orbit LLC), served b
 - `blog/wise-mind-dbt/` holds the wise mind handout and worksheet. `wise-mind-source.html` (noindex) is printed to `wise-mind-worksheet-letter.pdf` / `-a4.pdf` (2 pages), and also produces `wise-mind-handout.png` (page 1), `wise-mind-worksheet.png` (page 2), `wise-mind-diagram.png` (the diagram alone) and `wise-mind-og.png` (1200×630). Keep its seven practices in step with the article.
 - `blog/dbt-cheat-sheet/` holds the graphic cheat sheet. `cheat-sheet-source.html` (noindex) is printed to `dbt-cheat-sheet-letter.pdf` / `-a4.pdf` (3 pages), and each page is also a PNG: `dbt-cheat-sheet.png`, `which-dbt-skill.png` and `dbt-acronyms.png`, plus `dbt-cheat-sheet-og.png` (1200×630). Its 30 skills match the online card and the skills cards; keep the sheets and the article in step. Icons are Lucide (ISC license, notice in the source file).
 - `blog/dbt-diary-card-apps/` compares the first ten US App Store results for "dbt diary card". The order, ratings, prices and dates are a snapshot from December 24, 2026; update them together (page, ItemList schema and `dbt-diary-card-apps-og.png`), and keep the note that Lean Orbit makes one of the apps.
+- `for-therapists/` lists every PDF with permission to photocopy, plus text for clinicians to copy. When you add or rename a PDF, update its table and schema. Its `.webp` thumbnails are 440px copies of the PDF previews.
+- `app-weekly-chart.webp` (home page app box) is cropped from the app screenshot `skills-by-module-800.webp` on leanorbit.app. Replace it if the app’s weekly summary changes.
 - `site.css` is a copy of `leanorbit.app/dbtdailydiary/site.css`, the shared look of the DBT pages.
 - `app-store-badge.svg` (black) and `app-store-badge-white.svg` (white, for dark-green sections) are Apple's official US "Download on the App Store" badges. Use them unmodified for every App Store link, at least 40px tall.
 - `robots.txt` explicitly allows search engines and AI search crawlers (OpenAI's OAI-SearchBot, ChatGPT-User and GPTBot; Claude and Perplexity search bots). To stop AI training while staying in ChatGPT search, change `GPTBot` to `Disallow: /` and leave `OAI-SearchBot` allowed.
@@ -27,10 +29,11 @@ Marketing site for **DBT Diary Card: Skills Tracker** (Lean Orbit LLC), served b
 
 App Store links (`href`s) use the App Store Connect campaign link, so installs from this site show up under Analytics → Acquisition → Campaigns as `dbtdiarycard-online`:
 `https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&ct=dbtdiarycard-online&mt=8` (write `&amp;` for `&` inside HTML attributes).
+Two placements use their own `ct`, so their installs show separately: `dbt-therapists` (the therapists page) and `dbt-ios-prompt` (the home page prompt for iPhone and iPad visitors with 3 or more days filled in). App Store Connect shows a campaign only after 5 first-time downloads.
 Leave the plain `https://apps.apple.com/app/id6759234731` in JSON-LD (`installUrl`, `downloadUrl`, `sameAs`) and in `llms.txt`. Those identify the app, and a tagged link copied by an AI assistant would misattribute its traffic to this campaign.
 
 `iphone/index.html` is the short link https://dbtdiarycard.online/iphone for TikTok captions and the bio. It redirects to the same App Store link with `ct=tiktok`, and shows a badge if the redirect is blocked. The destination appears three times in that file (script, noscript refresh, badge); change all three together. It is noindex, so keep it out of `sitemap.xml`.
 
 ## Visitors' data
 
-The diary card stores entries in the browser's localStorage under the key `lo-dbt-diary-card-v1`. That storage belongs to this domain. If the domain ever changes, visitors would lose their saved entries, so don't change it lightly.
+The diary card stores entries in the browser's localStorage under the key `lo-dbt-diary-card-v1`. `lo-dbt-ios-prompt-hidden` remembers that someone closed the app prompt. That storage belongs to this domain. If the domain ever changes, visitors would lose their saved entries, so don't change it lightly.

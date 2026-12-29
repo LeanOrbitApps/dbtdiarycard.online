@@ -20,6 +20,8 @@
 {"@type":"Question","name":"Can I print a blank DBT diary card?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use Print blank card. It prints the rows you have set up with empty cells, so you can customize the emotions, urges and behaviors first. A standard blank card is also available as a free PDF in US Letter or A4."}},
 {"@type":"Question","name":"How do I save my diary card as a PDF?","acceptedAnswer":{"@type":"Answer","text":"Select Print / Save PDF, then choose Save as PDF as the destination in your browser's print dialog. The card prints on one landscape page where possible."}},
 {"@type":"Question","name":"What do the 0 to 5 and 0 to 7 scales mean?","acceptedAnswer":{"@type":"Answer","text":"Emotions and urges are rated from 0 (none) to 5 (most intense). The skills-use rating from 0 to 7 records whether you thought about skills, tried them, and whether they helped. Use the definitions your therapist gives you if they differ."}},
+{"@type":"Question","name":"What should I track as target behaviors?","acceptedAnswer":{"@type":"Answer","text":"Track the specific behaviors you and your therapist agreed to reduce or increase. In DBT, life-threatening behaviors come first, then things that get in the way of therapy, then things that hurt your quality of life. Word each one so you can answer yes or no each day, such as “missed work” or “took meds as prescribed.” Two or three are enough to start."}},
+{"@type":"Question","name":"Can I use a DBT diary card without a therapist?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can use it on your own to notice patterns in your moods, urges and skills. A diary card is one part of DBT, though, and it works best with a DBT therapist or skills group who can help you act on what it shows. If you have urges to hurt yourself, please talk to a professional rather than tracking them alone."}},
 {"@type":"Question","name":"Can my therapist see my diary card?","acceptedAnswer":{"@type":"Answer","text":"No. Nothing is sent anywhere. Your therapist only sees the card if you print it, save it as a PDF and share it, or show them your screen."}},
 {"@type":"Question","name":"Does this replace therapy or a crisis service?","acceptedAnswer":{"@type":"Answer","text":"No. It is a self-tracking tool, not therapy, medical advice or crisis monitoring. If you are in danger or might act on urges to hurt yourself, call or text 988 in the US, or contact local emergency services."}},
 {"@type":"Question","name":"Is there a DBT diary card app?","acceptedAnswer":{"@type":"Answer","text":"Yes. DBT Diary Card: Skills Tracker by Lean Orbit is an iPhone and iPad app with reminders, an optional app lock, weekly summaries and PDF export. It is a free download with paid full access."}}
@@ -115,10 +117,14 @@
 .dc-data{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .dc-data p{width:100%;font-size:.8rem;color:var(--muted);margin:0 0 4px}
 .dc-btn.danger{color:#9a3b1c}
-.dc-app{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:var(--mint);border-radius:12px;padding:22px 26px;margin:0 auto 10px}
-.dc-app img{width:58px;height:58px;border-radius:14px}
-.dc-app h2{font:1.4rem/1.25 var(--serif);letter-spacing:-.02em;margin:0 0 4px}
-.dc-app p{margin:0;font-size:.88rem;color:var(--muted)}
+.dc-app{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;background:var(--mint);border-radius:12px;padding:32px 36px;margin:0 auto 10px}
+.dc-app h2{font:1.7rem/1.2 var(--serif);letter-spacing:-.02em;margin:0 0 10px}
+.dc-app-copy p{margin:0 0 16px;font-size:.94rem;color:var(--muted)}
+.dc-app-shot{margin:0}.dc-app-shot img{width:100%;height:auto;border-radius:14px;background:#fff;box-shadow:0 18px 42px -22px #17392e59}
+.dc-app-shot figcaption{font-size:.72rem;color:var(--muted);margin-top:10px}
+.dc-ios{display:none;background:var(--mint);border-radius:8px;padding:14px 44px 14px 16px;margin:0 0 16px;font-size:.88rem;line-height:1.55;position:relative}
+.dc-ios.show{display:block}.dc-ios p{margin:0 0 6px}.dc-ios .fine{margin:0;font-size:.76rem}
+.dc-ios .x{position:absolute;top:2px;right:2px;border:0;background:none;font-size:1.3rem;color:var(--muted);cursor:pointer;min-width:44px;min-height:44px}
 .dc-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:10px 0 8px}
 .dc-table th,.dc-table td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left;vertical-align:top}
 .dc-table thead th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -134,7 +140,7 @@
 #dc-print{display:none}
 noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 @media(max-width:900px){.dc-cust{grid-template-columns:1fr}.dc-notes{grid-template-columns:repeat(2,minmax(0,1fr))}.dc-scales{grid-template-columns:1fr}}
-@media(max-width:700px){.dc-tool{padding:16px 14px;border-radius:12px;margin-inline:-6px}.dc-meta{grid-template-columns:1fr 1fr}.dc-meta>div:first-child{grid-column:1/-1}.dc-week h2{font-size:1.25rem;min-width:0}.dc-tabs{gap:4px}.dc-tab{font-size:.64rem;padding:7px 0}.dc-tab b{font-size:.9rem}.dc-seg button{width:36px;height:38px}.dc-item .dc-label{flex-basis:100%}.dc-app{grid-template-columns:1fr;text-align:left;padding:20px}.dc-app img{display:none}.dc-foot .spacer{display:none}.dc-hero .trust-list{gap:6px 14px;margin-top:12px;padding-top:12px}.dc-hero{padding-top:14px;padding-bottom:6px}.dc-hero h1{font-size:2.5rem}.dc-hero .lead{font-size:.98rem;line-height:1.6;margin-bottom:0}.dc-hero .eyebrow{margin-bottom:8px}.dc-bar{flex-direction:column;align-items:stretch;gap:12px}.dc-week{flex-wrap:nowrap;gap:6px}.dc-week h2{flex:1;text-align:center;font-size:1.12rem;margin:0}.dc-week .dc-btn{padding:9px 9px}.dc-toggle{display:flex}.dc-toggle button{flex:1}}
+@media(max-width:700px){.dc-tool{padding:16px 14px;border-radius:12px;margin-inline:-6px}.dc-meta{grid-template-columns:1fr 1fr}.dc-meta>div:first-child{grid-column:1/-1}.dc-week h2{font-size:1.25rem;min-width:0}.dc-tabs{gap:4px}.dc-tab{font-size:.64rem;padding:7px 0}.dc-tab b{font-size:.9rem}.dc-seg button{width:36px;height:38px}.dc-item .dc-label{flex-basis:100%}.dc-app{grid-template-columns:1fr;text-align:left;padding:20px}.dc-app{gap:22px}.dc-foot .spacer{display:none}.dc-hero .trust-list{gap:6px 14px;margin-top:12px;padding-top:12px}.dc-hero{padding-top:14px;padding-bottom:6px}.dc-hero h1{font-size:2.5rem}.dc-hero .lead{font-size:.98rem;line-height:1.6;margin-bottom:0}.dc-hero .eyebrow{margin-bottom:8px}.dc-bar{flex-direction:column;align-items:stretch;gap:12px}.dc-week{flex-wrap:nowrap;gap:6px}.dc-week h2{flex:1;text-align:center;font-size:1.12rem;margin:0}.dc-week .dc-btn{padding:9px 9px}.dc-toggle{display:flex}.dc-toggle button{flex:1}}
 @media print{
   @page{size:letter landscape;margin:.35in}
   body>*:not(#dc-print){display:none!important}
@@ -158,7 +164,7 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 </style></head><body><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><nav class="nav-inner" aria-label="Main navigation">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">d.</span><span>DBT Diary Card<span class="brand-sub">by Lean Orbit</span></span></a>
-<div class="nav-links"><a href="./" aria-current="page">Free card</a><a href="/printable-dbt-diary-card/">Printable</a><a href="https://www.leanorbit.app/dbtdailydiary/">The app</a><a href="/blog/">Guides</a><a href="https://www.leanorbit.app/dbtdailydiary/support.html">Support</a></div>
+<div class="nav-links"><a href="./" aria-current="page">Free card</a><a href="/printable-dbt-diary-card/">Printable</a><a href="https://www.leanorbit.app/dbtdailydiary/">The app</a><a href="/blog/">Guides</a><a href="/for-therapists/">Therapists</a></div>
 <a class="nav-badge" href="https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&amp;ct=dbtdiarycard-online&amp;mt=8"><img src="/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
 </nav></header>
 <main id="main">
@@ -194,6 +200,11 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
   <p><strong>It sounds like today was really hard.</strong> If you are thinking about suicide or might act on urges to hurt yourself, you don't have to handle it alone.</p>
   <p>In the US, call or text <a href="tel:988"><strong>988</strong></a> (Suicide &amp; Crisis Lifeline). Elsewhere, find a local line at <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> or call your local emergency number. If you have a safety plan or a coaching number from your therapist, now is a good time to use it.</p>
 </div>
+<div class="dc-ios" id="dc-ios">
+  <button class="x" type="button" data-act="hideios" aria-label="Hide this message">×</button>
+  <p><strong>Using this on your <span id="dc-ios-dev">iPhone</span>?</strong> The app adds daily reminders and an optional Face ID lock. <a href="https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&amp;ct=dbt-ios-prompt&amp;mt=8">See it on the App Store</a></p>
+  <p class="fine">Free to download, with paid full access. What you’ve entered here stays in this browser.</p>
+</div>
 <p class="dc-summary" id="dc-summary" aria-live="polite"></p>
 <div id="dc-view"></div>
 <div class="dc-foot">
@@ -216,9 +227,9 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 
 <section class="wrap" aria-label="DBT Diary Card app">
 <div class="dc-app">
-  <img src="icon.png" width="58" height="58" alt="" loading="lazy">
-  <div><h2>Rather keep your card on your phone?</h2><p>The DBT Diary Card app for iPhone and iPad adds daily reminders, an optional Face ID lock, weekly charts and PDF export for any date range.</p></div>
-  <a class="app-store-badge" href="https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&amp;ct=dbtdiarycard-online&amp;mt=8"><img src="/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+  <div class="dc-app-copy"><h2>Rather keep your card on your phone?</h2><p>The DBT Diary Card app for iPhone and iPad adds daily reminders, an optional Face ID lock, weekly charts and PDF export for any date range. Free to download, with paid full access.</p>
+  <a class="app-store-badge" href="https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&amp;ct=dbtdiarycard-online&amp;mt=8"><img src="/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a></div>
+  <figure class="dc-app-shot"><img src="/app-weekly-chart.webp" width="736" height="639" alt="Weekly chart in the app: skills used in each DBT module, with the number of uses and the average rating" loading="lazy"><figcaption>Skills by module in the app’s weekly summary. Example entries.</figcaption></figure>
 </div>
 </section>
 
@@ -268,6 +279,7 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 <p class="eyebrow">Prefer paper?</p>
 <h2>Printable DBT diary card (blank PDF)</h2>
 <p>Download a <a href="/printable-dbt-diary-card/">free printable DBT diary card</a> as a one-page blank PDF in US Letter or A4. To print a blank template with your own urges, emotions and target behaviors, set up your rows above and choose <em>Print blank card</em>.</p>
+<p>Are you a therapist or group leader? <a href="/for-therapists/">Get every printable in one place, with permission to photocopy →</a></p>
 </div></section>
 
 <section class="section dc-content" id="compare"><div class="wrap narrow prose">
@@ -305,6 +317,8 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 <details><summary>How do I save my diary card as a PDF?</summary><div class="answer"><p>Select <em>Print / Save PDF</em>, then choose <em>Save as PDF</em> as the destination in your browser's print dialog. On iPhone, open the print preview and use the share button to save the PDF to Files.</p></div></details>
 <details><summary>What do the 0–5 and 0–7 scales mean?</summary><div class="answer"><p>Emotions and urges are rated from 0 (none) to 5 (most intense). The 0–7 skills-use rating records whether you thought about skills, tried them, and whether they helped. <a href="#whats-on-the-card">See both scales</a>. Use your therapist's definitions if they differ.</p></div></details>
 <details><summary>Can I change the emotions, urges and behaviors?</summary><div class="answer"><p>Yes. Open <em>Customize rows</em> to rename, remove or add rows, choose whether the week starts on Monday or Sunday, and hide the skills checklist if you don't need it.</p></div></details>
+<details><summary>What should I track as target behaviors?</summary><div class="answer"><p>Track the specific behaviors you and your therapist agreed to reduce or increase. In DBT, life-threatening behaviors come first, then things that get in the way of therapy, then things that hurt your quality of life. Word each one so you can answer yes or no each day, such as “missed work” or “took meds as prescribed.” Two or three are enough to start.</p></div></details>
+<details><summary>Can I use a DBT diary card without a therapist?</summary><div class="answer"><p>Yes. You can use it on your own to notice patterns in your moods, urges and skills. A diary card is one part of DBT, though, and it works best with a DBT therapist or skills group who can help you act on what it shows. If you have urges to hurt yourself, please talk to a professional rather than tracking them alone.</p></div></details>
 <details><summary>Can my therapist see my diary card?</summary><div class="answer"><p>No. Nothing is sent anywhere. Your therapist only sees the card if you print it, save it as a PDF and share it, or show them your screen.</p></div></details>
 <details><summary>Does this replace therapy or a crisis service?</summary><div class="answer"><p>No. It is a self-tracking tool, not therapy, medical advice or crisis monitoring. If you are in danger or might act on urges to hurt yourself, call or text 988 in the US, or contact local emergency services.</p></div></details>
 <details><summary>Is there a DBT diary card app?</summary><div class="answer"><p>Yes. <a href="https://www.leanorbit.app/dbtdailydiary/index.html">DBT Diary Card: Skills Tracker</a> is an iPhone and iPad app by Lean Orbit with reminders, an optional app lock, weekly summaries and PDF export. It is a free download with paid full access. You can also <a href="/blog/dbt-diary-card-apps/">compare the top 10 DBT diary card apps</a>.</p></div></details>
@@ -321,12 +335,12 @@ noscript p{background:#fbf1e4;padding:16px;border-radius:8px}
 
 <section class="final-cta"><p class="eyebrow">Your next check-in</p><h2>Take your card with you.</h2><p>Reminders, an app lock, weekly charts and PDF export on iPhone and iPad.</p><a class="app-store-badge" href="https://apps.apple.com/app/apple-store/id6759234731?pt=126880952&amp;ct=dbtdiarycard-online&amp;mt=8"><img src="/app-store-badge-white.svg" width="120" height="40" alt="Download on the App Store"></a><p class="fine">iPhone &amp; iPad · iOS / iPadOS 17 or later · Free download with paid full access</p></section>
 </main>
-<footer class="site-footer"><div><a class="footer-brand" href="https://www.leanorbit.app/dbtdailydiary/index.html">DBT Diary Card: Skills Tracker</a><p>A personal record for the work between sessions.</p><p class="fine">A self-tracking tool. Not medical advice, diagnosis, treatment, or crisis monitoring.</p><p class="fine">© 2026 Lean Orbit LLC</p></div><nav aria-label="Footer navigation"><a href="/printable-dbt-diary-card/">Printable diary card</a><a href="/blog/">DBT guides</a><a href="https://www.leanorbit.app/dbtdailydiary/privacy.html">Privacy</a><a href="https://www.leanorbit.app/dbtdailydiary/support.html">Support &amp; FAQ</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a><a href="https://www.leanorbit.app/products.html">All Lean Orbit apps</a></nav></footer>
+<footer class="site-footer"><div><a class="footer-brand" href="https://www.leanorbit.app/dbtdailydiary/index.html">DBT Diary Card: Skills Tracker</a><p>A personal record for the work between sessions.</p><p class="fine">A self-tracking tool. Not medical advice, diagnosis, treatment, or crisis monitoring.</p><p class="fine">© 2026 Lean Orbit LLC</p></div><nav aria-label="Footer navigation"><a href="/printable-dbt-diary-card/">Printable diary card</a><a href="/blog/">DBT guides</a><a href="/for-therapists/">For therapists</a><a href="https://www.leanorbit.app/dbtdailydiary/privacy.html">Privacy</a><a href="https://www.leanorbit.app/dbtdailydiary/support.html">Support &amp; FAQ</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a><a href="https://www.leanorbit.app/products.html">All Lean Orbit apps</a></nav></footer>
 <div id="dc-print" aria-hidden="true"></div>
 <script>
 (function(){
 'use strict';
-var KEY='lo-dbt-diary-card-v1', VIEWKEY='lo-dbt-diary-card-view';
+var KEY='lo-dbt-diary-card-v1', VIEWKEY='lo-dbt-diary-card-view', IOSKEY='lo-dbt-ios-prompt-hidden';
 var SKILLS=[
  {k:'mf',m:'Mindfulness',items:['Wise mind','Observe','Describe','Participate','Nonjudgmental stance','One-mindfully','Effectiveness']},
  {k:'ie',m:'Interpersonal effectiveness',items:['DEAR MAN (getting what you want)','GIVE (keeping the relationship)','FAST (keeping self-respect)','Validating others','Mindfulness of others']},
@@ -340,13 +354,18 @@ function defaults(){return {weekStart:1,showSkills:true,
  behaviors:[{id:'b1',label:'Self-harm',crisis:true},{id:'b2',label:'Used drugs or alcohol'},{id:'b3',label:'Took meds as prescribed'}]};}
 var SECS=[{key:'urges',title:'Urges',hint:'0 = none · 5 = most intense',kind:'rate',max:5},{key:'emotions',title:'Emotions',hint:'0 = none · 5 = most intense',kind:'rate',max:5},{key:'behaviors',title:'Target behaviors',hint:'Y = happened · N = didn’t',kind:'yn'}];
 
-var S=null, storeOK=true, crisisHidden=false;
+var S=null, storeOK=true, crisisHidden=false, iosPrompt=false;
 try{var raw=localStorage.getItem(KEY); if(raw) S=JSON.parse(raw);}catch(e){storeOK=false;}
 if(!S||typeof S!=='object'||!S.cfg) S={v:1,cfg:defaults(),days:{},weeks:{}};
 S.days=S.days||{}; S.weeks=S.weeks||{};
 var C=S.cfg;
 
 var $=function(id){return document.getElementById(id);};
+// App prompt: iPhone and iPad only, for visitors who arrive with 3 or more days filled in. Decided once per visit, so it never appears while someone is typing.
+(function(){var iPad=/iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1), hidden=false;
+ try{hidden=localStorage.getItem(IOSKEY)==='1';}catch(e){}
+ iosPrompt=(iPad||/iPhone/.test(navigator.userAgent))&&!hidden&&Object.keys(S.days).length>=3;
+ if(iPad) $('dc-ios-dev').textContent='iPad';})();
 var root=$('dc-root'), viewEl=$('dc-view');
 var view='day';
 try{var sv=localStorage.getItem(VIEWKEY); if(sv==='grid'||sv==='day') view=sv;}catch(e){}
@@ -404,6 +423,8 @@ function refreshDerived(){
  // crisis
  var flag=false; for(var j=0;j<7;j++){C.urges.concat(C.emotions).forEach(function(r){if(r.crisis){var v=getR(keys[j],r.id); if(v!=null&&v>=r.crisis) flag=true;}}); C.behaviors.forEach(function(r){if(r.crisis&&getR(keys[j],r.id)==='Y') flag=true;});}
  $('dc-crisis').classList.toggle('show',flag&&!crisisHidden);
+ if(flag) iosPrompt=false; // never promote the app next to a crisis message
+ $('dc-ios').classList.toggle('show',iosPrompt);
 }
 function secOfRow(id){for(var i=0;i<SECS.length;i++){if(C[SECS[i].key].some(function(r){return r.id===id;})) return SECS[i];} return null;}
 
@@ -484,6 +505,7 @@ root.addEventListener('click',function(e){
  if(act==='prev'){setWeek(addDays(wkStart,-7)); render(); return;}
  if(act==='next'){setWeek(addDays(wkStart,7)); render(); return;}
  if(act==='today'){setWeek(startOfWeek(today)); render(); return;}
+ if(act==='hideios'){iosPrompt=false; try{localStorage.setItem(IOSKEY,'1');}catch(_){} refreshDerived(); return;}
  if(act==='hidecrisis'){crisisHidden=true; refreshDerived(); return;}
  if(act==='print'){doPrint(false); return;}
  if(act==='printblank'){doPrint(true); return;}
