@@ -5,7 +5,7 @@
 var K={
  tipp:['TIPP','dt-2','Put cold water on your face for up to 30 seconds, or breathe in for 5 and out for 7 for two minutes.','/blog/tipp-skill-dbt/','How to do TIPP','Skip the cold water and hard exercise unless a doctor says they’re OK for you if you have a heart or other medical condition, take beta blockers, have or had an eating disorder, or are allergic to cold. The breathing is usually fine.'],
  breathe:['Paced breathing (from TIPP)','dt-2','Breathe in for 5 and out for 7. Two minutes is enough to start.','/tools/paced-breathing/','Start the timer'],
- stop:['STOP','dt-0','Don’t move yet. Step back, notice what’s going on, then choose what to do.','/blog/dbt-cheat-sheet/','See STOP spelled out'],
+ stop:['STOP','dt-0','Don’t move yet. Step back, notice what’s going on, then choose what to do.','/blog/stop-skill-dbt/','How to do STOP'],
  pros:['Pros and cons','dt-1','List what acting on the urge gives you and costs you, tonight and tomorrow.'],
  soothe:['Self-soothe','dt-4','Pick one sense. A warm drink, a soft blanket, a song you love.'],
  accepts:['Distract (Wise Mind ACCEPTS)','dt-3','Do something that takes your full attention for 20 minutes. A game, a call, a puzzle.','/blog/dbt-cheat-sheet/','See what ACCEPTS stands for'],
